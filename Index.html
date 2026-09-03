@@ -1,0 +1,3130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bloquera El Éxito | Materiales de Construcción</title>
+
+    <meta name="description"
+          content="Bloquera El Éxito - Materiales para construcción en Guazacapán, Santa Rosa.">
+
+
+    <style>
+
+        /* =====================================================
+           COLORES
+        ===================================================== */
+
+        :root {
+
+            --azul: #0757a8;
+            --azul-oscuro: #04356a;
+            --anaranjado: #f58220;
+            --amarillo: #ffc400;
+            --blanco: #ffffff;
+            --gris: #666666;
+            --gris-claro: #f4f6f8;
+            --negro: #222222;
+
+            --sombra: 0 8px 25px rgba(0,0,0,0.10);
+
+        }
+
+
+        /* =====================================================
+           GENERAL
+        ===================================================== */
+
+        * {
+
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+
+        html {
+
+            scroll-behavior: smooth;
+
+        }
+
+
+        body {
+
+            font-family: Arial, Helvetica, sans-serif;
+
+            background: var(--gris-claro);
+
+            color: var(--negro);
+
+            overflow-x: hidden;
+
+            width: 100%;
+
+        }
+
+
+        img {
+
+            display: block;
+
+            width: 100%;
+
+            max-width: 100%;
+
+        }
+
+
+        a {
+
+            text-decoration: none;
+
+        }
+
+
+        button,
+        input {
+
+            font-family: inherit;
+
+        }
+
+
+        /* =====================================================
+           BARRA SUPERIOR
+        ===================================================== */
+
+        .topbar {
+
+            background: var(--azul-oscuro);
+
+            color: white;
+
+            padding: 9px 5%;
+
+            text-align: center;
+
+            font-size: 14px;
+
+        }
+
+
+        .topbar strong {
+
+            color: var(--amarillo);
+
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        header {
+
+            background: white;
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+            box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+
+            border-bottom: 5px solid var(--amarillo);
+
+        }
+
+
+        .navbar {
+
+            max-width: 1250px;
+
+            min-height: 80px;
+
+            margin: auto;
+
+            padding: 10px 5%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+        }
+
+
+        /* =====================================================
+           NOMBRE
+        ===================================================== */
+
+        .logo {
+
+            display: flex;
+
+            align-items: center;
+
+            font-weight: 900;
+
+            font-size: 25px;
+
+            white-space: nowrap;
+
+        }
+
+
+        .nombre-azul {
+
+            color: var(--azul);
+
+        }
+
+
+        .nombre-anaranjado {
+
+            color: var(--anaranjado);
+
+        }
+
+
+        .nombre-amarillo {
+
+            color: var(--amarillo);
+
+        }
+
+
+        /* =====================================================
+           MENÚ
+        ===================================================== */
+
+        .nav-links {
+
+            list-style: none;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 5px;
+
+        }
+
+
+        .nav-links a {
+
+            display: block;
+
+            padding: 11px 15px;
+
+            border-radius: 8px;
+
+            color: var(--negro);
+
+            font-weight: bold;
+
+            transition: 0.3s;
+
+        }
+
+
+        .nav-links a:hover {
+
+            background: var(--azul);
+
+            color: white;
+
+        }
+
+
+        /* =====================================================
+           BOTÓN MENÚ TELÉFONO
+        ===================================================== */
+
+        .menu-btn {
+
+            display: none;
+
+            border: none;
+
+            background: var(--azul);
+
+            color: white;
+
+            font-size: 25px;
+
+            padding: 8px 13px;
+
+            border-radius: 8px;
+
+            cursor: pointer;
+
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+
+            min-height: 720px;
+
+            background:
+                linear-gradient(
+                    rgba(4,53,106,0.48),
+                    rgba(7,87,168,0.42)
+                ),
+                url("./Perfil.jpeg");
+
+            background-size: cover;
+
+            background-position: center;
+
+            background-repeat: no-repeat;
+
+            display: flex;
+
+            align-items: center;
+
+            color: white;
+
+            padding: 80px 5%;
+
+        }
+
+
+        .hero-container {
+
+            width: 100%;
+
+            max-width: 1250px;
+
+            margin: auto;
+
+        }
+
+
+        .hero-content {
+
+            max-width: 780px;
+
+        }
+
+
+        .hero-badge {
+
+            display: inline-block;
+
+            background: var(--amarillo);
+
+            color: var(--negro);
+
+            padding: 9px 20px;
+
+            border-radius: 30px;
+
+            font-size: 15px;
+
+            font-weight: 900;
+
+            margin-bottom: 22px;
+
+        }
+
+
+        .hero h1 {
+
+            font-size: clamp(45px, 7vw, 82px);
+
+            line-height: 1;
+
+            margin-bottom: 25px;
+
+            text-shadow: 0 3px 10px rgba(0,0,0,0.35);
+
+        }
+
+
+        .hero h1 .azul {
+
+            color: var(--amarillo);
+
+        }
+
+
+        .hero h1 .exito {
+
+            color: var(--anaranjado);
+
+        }
+
+
+        .hero p {
+
+            max-width: 720px;
+
+            font-size: 21px;
+
+            line-height: 1.7;
+
+            margin-bottom: 35px;
+
+            text-shadow: 0 2px 5px rgba(0,0,0,0.35);
+
+        }
+
+
+        .hero-buttons {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 15px;
+
+        }
+
+
+        /* =====================================================
+           BOTONES
+        ===================================================== */
+
+        .btn {
+
+            display: inline-block;
+
+            padding: 15px 27px;
+
+            border-radius: 9px;
+
+            font-weight: 900;
+
+            transition: 0.3s;
+
+            border: 2px solid transparent;
+
+        }
+
+
+        .btn-primary {
+
+            background: var(--anaranjado);
+
+            color: white;
+
+        }
+
+
+        .btn-primary:hover {
+
+            background: #d96a0c;
+
+            transform: translateY(-3px);
+
+        }
+
+
+        .btn-secondary {
+
+            background: white;
+
+            color: var(--azul);
+
+        }
+
+
+        .btn-secondary:hover {
+
+            background: var(--amarillo);
+
+            color: var(--negro);
+
+            transform: translateY(-3px);
+
+        }
+
+
+        /* =====================================================
+           SECCIONES
+        ===================================================== */
+
+        section {
+
+            padding: 85px 5%;
+
+        }
+
+
+        .container {
+
+            max-width: 1250px;
+
+            margin: auto;
+
+            width: 100%;
+
+        }
+
+
+        .section-title {
+
+            text-align: center;
+
+            margin-bottom: 45px;
+
+        }
+
+
+        .section-title small {
+
+            color: var(--anaranjado);
+
+            font-weight: 900;
+
+            text-transform: uppercase;
+
+            letter-spacing: 1px;
+
+        }
+
+
+        .section-title h2 {
+
+            color: var(--azul-oscuro);
+
+            font-size: clamp(32px, 5vw, 48px);
+
+            margin: 8px 0 12px;
+
+        }
+
+
+        .section-title p {
+
+            max-width: 720px;
+
+            margin: auto;
+
+            color: var(--gris);
+
+            font-size: 16px;
+
+            line-height: 1.6;
+
+        }
+
+
+        /* =====================================================
+           PRODUCTOS
+        ===================================================== */
+
+        .products-section {
+
+            background: var(--gris-claro);
+
+        }
+
+
+        /* =====================================================
+           BUSCADOR
+        ===================================================== */
+
+        .search-box {
+
+            max-width: 700px;
+
+            margin: 0 auto 30px;
+
+        }
+
+
+        .search-box input {
+
+            width: 100%;
+
+            padding: 17px 20px;
+
+            border: 2px solid #ddd;
+
+            border-radius: 12px;
+
+            background: white;
+
+            font-size: 16px;
+
+            outline: none;
+
+        }
+
+
+        .search-box input:focus {
+
+            border-color: var(--azul);
+
+        }
+
+
+        /* =====================================================
+           FILTROS
+        ===================================================== */
+
+        .filters {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            justify-content: center;
+
+            gap: 10px;
+
+            margin-bottom: 40px;
+
+        }
+
+
+        .filter-btn {
+
+            border: 2px solid var(--azul);
+
+            background: white;
+
+            color: var(--azul);
+
+            padding: 10px 18px;
+
+            border-radius: 30px;
+
+            cursor: pointer;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+
+        }
+
+
+        .filter-btn:hover,
+        .filter-btn.active {
+
+            background: var(--azul);
+
+            color: white;
+
+        }
+
+
+        /* =====================================================
+           GRID PRODUCTOS
+        ===================================================== */
+
+        .product-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 28px;
+
+        }
+
+
+        .product-card {
+
+            background: white;
+
+            border-radius: 17px;
+
+            overflow: hidden;
+
+            box-shadow: var(--sombra);
+
+            transition: 0.3s;
+
+        }
+
+
+        .product-card:hover {
+
+            transform: translateY(-7px);
+
+        }
+
+
+        .product-image {
+
+            height: 245px;
+
+            overflow: hidden;
+
+            background: #ddd;
+
+        }
+
+
+        .product-image img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: 0.5s;
+
+        }
+
+
+        .product-card:hover .product-image img {
+
+            transform: scale(1.06);
+
+        }
+
+
+        .product-info {
+
+            padding: 23px;
+
+        }
+
+
+        .product-category {
+
+            color: var(--anaranjado);
+
+            font-size: 13px;
+
+            font-weight: 900;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .product-info h3 {
+
+            color: var(--azul-oscuro);
+
+            font-size: 23px;
+
+            margin: 5px 0 10px;
+
+        }
+
+
+        .product-info p {
+
+            color: var(--gris);
+
+            font-size: 15px;
+
+            line-height: 1.6;
+
+        }
+
+
+        /* =====================================================
+           CARACTERÍSTICAS
+        ===================================================== */
+
+        .features {
+
+            background: white;
+
+        }
+
+
+        .feature-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 25px;
+
+        }
+
+
+        .feature {
+
+            padding: 30px;
+
+            background: var(--gris-claro);
+
+            border-radius: 15px;
+
+            border-left: 5px solid var(--anaranjado);
+
+        }
+
+
+        .feature h3 {
+
+            color: var(--azul);
+
+            margin-bottom: 10px;
+
+            font-size: 21px;
+
+        }
+
+
+        .feature p {
+
+            color: var(--gris);
+
+            line-height: 1.6;
+
+        }
+
+
+        /* =====================================================
+           UBICACIÓN
+        ===================================================== */
+
+        .location {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    var(--azul-oscuro),
+                    var(--azul)
+                );
+
+            color: white;
+
+        }
+
+
+        .location-grid {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 45px;
+
+            align-items: center;
+
+        }
+
+
+        .location h2 {
+
+            font-size: clamp(35px, 5vw, 50px);
+
+            margin-bottom: 20px;
+
+        }
+
+
+        .location p {
+
+            color: #e7edf5;
+
+            margin-bottom: 15px;
+
+            line-height: 1.6;
+
+        }
+
+
+        .address {
+
+            padding: 23px;
+
+            margin: 25px 0;
+
+            border-left: 5px solid var(--amarillo);
+
+            border-radius: 10px;
+
+            background: rgba(255,255,255,0.10);
+
+        }
+
+
+        .address strong {
+
+            color: var(--amarillo);
+
+            font-size: 20px;
+
+        }
+
+
+        .map {
+
+            width: 100%;
+
+            height: 380px;
+
+            border: 0;
+
+            border-radius: 17px;
+
+        }
+
+
+
+        /* =====================================================
+           CONTACTO - DISEÑO MODERNO Y RESPONSIVO
+        ===================================================== */
+
+        .contact {
+            background:
+                linear-gradient(180deg, #f7f9fc 0%, #eef3f8 100%);
+            padding: 95px 5%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact::before {
+            content: "";
+            position: absolute;
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: rgba(7,87,168,0.06);
+            top: -120px;
+            left: -100px;
+        }
+
+        .contact::after {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            background: rgba(245,130,32,0.06);
+            bottom: -100px;
+            right: -70px;
+        }
+
+        .contact .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact .section-title {
+            margin-bottom: 48px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 28px;
+            max-width: 1050px;
+            margin: auto;
+            align-items: stretch;
+        }
+
+        .contact-card {
+            position: relative;
+            padding: 38px;
+            text-align: center;
+            background: rgba(255,255,255,0.96);
+            border: 1px solid rgba(7,87,168,0.08);
+            border-radius: 22px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+        }
+
+        .contact-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(
+                90deg,
+                var(--azul),
+                var(--anaranjado),
+                var(--amarillo)
+            );
+        }
+
+        .contact-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 42px rgba(0,0,0,0.12);
+        }
+
+        .contact-icon {
+            width: 68px;
+            height: 68px;
+            margin: 4px auto 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--azul), var(--azul-oscuro));
+            color: white;
+            font-size: 29px;
+            font-weight: 900;
+            box-shadow: 0 8px 20px rgba(7,87,168,0.22);
+        }
+
+        .contact-card.products-card .contact-icon {
+            background: linear-gradient(135deg, var(--anaranjado), #e66d0c);
+            box-shadow: 0 8px 20px rgba(245,130,32,0.22);
+        }
+
+        .contact-card h3 {
+            color: var(--azul-oscuro);
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .contact-card > p {
+            color: var(--gris);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .phone-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 25px;
+        }
+
+        .phone-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            padding: 18px 12px;
+            border-radius: 15px;
+            background: #f5f7fa;
+            border: 1px solid #e7ebef;
+            transition: 0.25s ease;
+        }
+
+        .phone-item:hover {
+            background: #eef5fc;
+            border-color: rgba(7,87,168,0.22);
+            transform: translateY(-2px);
+        }
+
+        .phone-item .phone-label {
+            margin: 0;
+            color: var(--anaranjado);
+            font-size: 12px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .phone-number {
+            display: block;
+            margin: 0;
+            font-size: clamp(18px, 2vw, 22px);
+            font-weight: 900;
+            color: var(--azul);
+            white-space: nowrap;
+        }
+
+        .phone-number:hover {
+            color: var(--anaranjado);
+        }
+
+        .call-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 190px;
+            margin-top: 25px;
+            padding: 14px 24px;
+            border-radius: 12px;
+            background: var(--azul);
+            color: white;
+            font-weight: 900;
+            transition: 0.3s ease;
+            box-shadow: 0 7px 18px rgba(7,87,168,0.18);
+        }
+
+        .call-button:hover {
+            background: var(--anaranjado);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(245,130,32,0.2);
+        }
+
+        .contact-products-text {
+            margin-top: 20px;
+            font-weight: bold;
+            color: var(--azul);
+            line-height: 1.8;
+        }
+
+        @media (max-width: 750px) {
+            .contact {
+                padding: 65px 5%;
+            }
+
+            .contact .section-title {
+                margin-bottom: 32px;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                max-width: 560px;
+            }
+
+            .contact-card {
+                padding: 32px 20px;
+                border-radius: 18px;
+            }
+
+            .contact-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 25px;
+            }
+
+            .contact-card h3 {
+                font-size: 22px;
+            }
+
+            .phone-list {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .phone-item {
+                padding: 15px 10px;
+            }
+
+            .phone-number {
+                font-size: 20px;
+            }
+
+            .contact-products-text {
+                font-size: 15px;
+            }
+
+            .call-button {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+
+        @media (max-width: 430px) {
+            .contact {
+                padding: 55px 4%;
+            }
+
+            .contact-card {
+                padding: 28px 16px;
+            }
+
+            .contact-card > p {
+                font-size: 15px;
+            }
+
+            .phone-number {
+                font-size: 19px;
+            }
+        }
+
+        /* =====================================================
+           FOOTER LIMPIO
+        ===================================================== */
+
+        footer {
+
+            background: #021f3f;
+
+            color: white;
+
+            padding: 28px 5% 20px;
+
+        }
+
+
+        .footer-grid {
+
+            display: none;
+
+        }
+
+
+        .copyright {
+
+            max-width: 1000px;
+
+            margin: auto;
+
+            padding: 0;
+
+            border: none;
+
+            text-align: center;
+
+            color: #bfc7d0;
+
+            font-size: 14px;
+
+        }
+
+
+        /* =====================================================
+           SIN RESULTADOS
+        ===================================================== */
+
+        .no-results {
+
+            display: none;
+
+            grid-column: 1 / -1;
+
+            text-align: center;
+
+            padding: 50px 20px;
+
+            color: var(--gris);
+
+        }
+
+
+        /* =====================================================
+           TABLET
+        ===================================================== */
+
+        @media (max-width: 1000px) {
+
+            .product-grid {
+
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+
+
+            .feature-grid {
+
+                grid-template-columns: 1fr 1fr;
+
+            }
+
+
+            .hero {
+
+                min-height: 650px;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           TELÉFONOS
+        ===================================================== */
+
+        @media (max-width: 750px) {
+
+            body {
+
+                width: 100%;
+
+                overflow-x: hidden;
+
+            }
+
+
+            /* BARRA SUPERIOR */
+
+            .topbar {
+
+                font-size: 12px;
+
+                padding: 8px 15px;
+
+                line-height: 1.4;
+
+            }
+
+
+            /* HEADER */
+
+            .navbar {
+
+                min-height: 70px;
+
+                padding: 8px 5%;
+
+            }
+
+
+            .logo {
+
+                font-size: 19px;
+
+                max-width: calc(100% - 60px);
+
+            }
+
+
+            .menu-btn {
+
+                display: block;
+
+                flex-shrink: 0;
+
+            }
+
+
+            /* MENÚ */
+
+            .nav-links {
+
+                position: absolute;
+
+                top: 75px;
+
+                left: 0;
+
+                width: 100%;
+
+                background: white;
+
+                display: none;
+
+                flex-direction: column;
+
+                padding: 12px 5%;
+
+                box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+
+            }
+
+
+            .nav-links.active {
+
+                display: flex;
+
+            }
+
+
+            .nav-links li {
+
+                width: 100%;
+
+            }
+
+
+            .nav-links a {
+
+                width: 100%;
+
+                text-align: center;
+
+                padding: 13px;
+
+            }
+
+
+            /* HERO */
+
+            .hero {
+
+                min-height: 600px;
+
+                padding: 60px 6%;
+
+                background-position: center;
+
+            }
+
+
+            .hero-content {
+
+                max-width: 100%;
+
+            }
+
+
+            .hero-badge {
+
+                font-size: 13px;
+
+                padding: 8px 15px;
+
+            }
+
+
+            .hero h1 {
+
+                font-size: clamp(42px, 12vw, 62px);
+
+                line-height: 1.05;
+
+            }
+
+
+            .hero p {
+
+                font-size: 17px;
+
+                line-height: 1.6;
+
+            }
+
+
+            .hero-buttons {
+
+                flex-direction: column;
+
+                width: 100%;
+
+            }
+
+
+            .btn {
+
+                width: 100%;
+
+                text-align: center;
+
+            }
+
+
+            /* SECCIONES */
+
+            section {
+
+                padding: 60px 5%;
+
+            }
+
+
+            .section-title {
+
+                margin-bottom: 32px;
+
+            }
+
+
+            .section-title h2 {
+
+                font-size: 34px;
+
+            }
+
+
+            .section-title p {
+
+                font-size: 15px;
+
+            }
+
+
+            /* PRODUCTOS */
+
+            .product-grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 22px;
+
+            }
+
+
+            .product-card {
+
+                width: 100%;
+
+            }
+
+
+            .product-image {
+
+                height: 240px;
+
+            }
+
+
+            .product-info {
+
+                padding: 20px;
+
+            }
+
+
+            /* BUSCADOR */
+
+            .search-box {
+
+                width: 100%;
+
+            }
+
+
+            .search-box input {
+
+                font-size: 15px;
+
+                padding: 15px;
+
+            }
+
+
+            /* FILTROS */
+
+            .filters {
+
+                justify-content: flex-start;
+
+                overflow-x: auto;
+
+                flex-wrap: nowrap;
+
+                padding-bottom: 8px;
+
+                -webkit-overflow-scrolling: touch;
+
+                scrollbar-width: none;
+
+            }
+
+
+            .filters::-webkit-scrollbar {
+
+                display: none;
+
+            }
+
+
+            .filter-btn {
+
+                flex-shrink: 0;
+
+                font-size: 13px;
+
+                padding: 9px 15px;
+
+            }
+
+
+            /* CARACTERÍSTICAS */
+
+            .feature-grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 18px;
+
+            }
+
+
+            .feature {
+
+                padding: 25px;
+
+            }
+
+
+            /* UBICACIÓN */
+
+            .location-grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+
+            }
+
+
+            .location h2 {
+
+                font-size: 38px;
+
+            }
+
+
+            .map {
+
+                height: 300px;
+
+            }
+
+
+            /* CONTACTO */
+
+            .contact {
+
+                padding: 65px 5%;
+
+            }
+
+
+            .contact-grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 20px;
+
+            }
+
+
+            .contact-card {
+
+                padding: 32px 20px;
+
+            }
+
+
+            .contact-card h3 {
+
+                font-size: 22px;
+
+            }
+
+
+            .phone-item {
+
+                flex-direction: column;
+
+                gap: 5px;
+
+            }
+
+
+            .phone-number {
+
+                font-size: 21px;
+
+            }
+
+
+            /* FOOTER */
+
+            footer {
+
+                padding: 25px 15px 20px;
+
+            }
+
+
+            .copyright {
+
+                font-size: 12px;
+
+                line-height: 1.5;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           TELÉFONOS PEQUEÑOS
+        ===================================================== */
+
+        @media (max-width: 430px) {
+
+            .logo {
+
+                font-size: 16px;
+
+            }
+
+
+            .hero {
+
+                min-height: 570px;
+
+                padding: 50px 5%;
+
+            }
+
+
+            .hero h1 {
+
+                font-size: 43px;
+
+            }
+
+
+            .hero p {
+
+                font-size: 16px;
+
+            }
+
+
+            .hero-badge {
+
+                font-size: 12px;
+
+            }
+
+
+            .product-image {
+
+                height: 220px;
+
+            }
+
+
+            .section-title h2 {
+
+                font-size: 30px;
+
+            }
+
+
+            .location h2 {
+
+                font-size: 34px;
+
+            }
+
+
+            .map {
+
+                height: 270px;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           AJUSTES EXTRA PARA TELÉFONOS
+        ===================================================== */
+
+        @media (max-width: 750px) {
+            .navbar {
+                gap: 10px;
+            }
+
+            .logo {
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .hero {
+                background-position: 58% center;
+            }
+
+            .hero h1 {
+                word-break: normal;
+            }
+
+            .hero p {
+                max-width: 100%;
+            }
+
+            .filters {
+                margin-left: -2px;
+                margin-right: -2px;
+            }
+
+            .location .btn {
+                width: 100%;
+            }
+
+            .address {
+                padding: 20px;
+            }
+
+            .map {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            footer {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .logo {
+                font-size: 15px;
+            }
+
+            .menu-btn {
+                font-size: 22px;
+                padding: 7px 11px;
+            }
+
+            .hero h1 {
+                font-size: 39px;
+            }
+
+            .section-title h2 {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         BARRA SUPERIOR
+    ===================================================== -->
+
+    <div class="topbar">
+
+        <strong>Bloquera El Éxito</strong>
+
+        &nbsp; | &nbsp;
+
+        Materiales para construcción
+
+    </div>
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+
+            <a href="#inicio" class="logo">
+
+                <div>
+
+                    <span class="nombre-azul">
+                        Bloquera
+                    </span>
+
+                    <span class="nombre-anaranjado">
+                        El
+                    </span>
+
+                    <span class="nombre-amarillo">
+                        Éxito
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <button
+                class="menu-btn"
+                id="menuBtn"
+                aria-label="Abrir menú"
+            >
+
+                ☰
+
+            </button>
+
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+
+                    <a href="#inicio">
+                        Inicio
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#productos">
+                        Productos
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#ubicacion">
+                        Ubicación
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#contacto">
+                        Contacto
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         INICIO
+    ===================================================== -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-container">
+
+            <div class="hero-content">
+
+
+                <div class="hero-badge">
+
+                    Materiales para construcción
+
+                </div>
+
+
+                <h1>
+
+                    <span class="azul">
+                        Bloquera
+                    </span>
+
+                    <br>
+
+                    <span class="exito">
+                        El Éxito
+                    </span>
+
+                </h1>
+
+
+                <p>
+
+                    Ubicados en Kilometro 114. Ruta CA02, Aldea Poza de Agua Guazacapan S.R. Frente a Hotel Costa Linda.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+
+                    <a
+                        href="#productos"
+                        class="btn btn-primary"
+                    >
+
+                        Ver productos
+
+                    </a>
+
+
+                    <a
+                        href="#ubicacion"
+                        class="btn btn-secondary"
+                    >
+
+                        Nuestra ubicación
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         PRODUCTOS
+    ===================================================== -->
+
+    <section
+        class="products-section"
+        id="productos"
+    >
+
+        <div class="container">
+
+
+            <div class="section-title">
+
+                <small>
+                    Materiales
+                </small>
+
+                <h2>
+                    Nuestros productos
+                </h2>
+
+                <p>
+                    Conoce los diferentes materiales que
+                    tenemos disponibles.
+                </p>
+
+            </div>
+
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Buscar producto..."
+                >
+
+            </div>
+
+
+            <div class="filters">
+
+
+                <button
+                    class="filter-btn active"
+                    data-filter="todos"
+                >
+                    Todos
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    data-filter="arenas"
+                >
+                    Arenas
+                </button>
+<button
+                    class="filter-btn"
+                    data-filter="cemento"
+                >
+                    Cemento
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    data-filter="block"
+                >
+                    Block
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    data-filter="hierro"
+                >
+                    Hierro
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    data-filter="lamina"
+                >
+                    Lámina
+                </button>
+
+
+                <button
+                    class="filter-btn"
+                    data-filter="pvc"
+                >
+                    PVC
+                </button>
+
+
+            </div>
+
+
+            <div
+                class="product-grid"
+                id="productGrid"
+            >
+
+
+                <!-- ARENA POMA -->
+
+                <article
+                    class="product-card"
+                    data-category="arenas"
+                    data-name="arena poma"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./ArenaP.jpeg"
+                            alt="Arena Poma"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Arenas
+                        </span>
+
+                        <h3>
+                            Arena Poma
+                        </h3>
+
+                        <p>
+                            Arena Poma para rellenos.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ARENA ROJA -->
+
+                <article
+                    class="product-card"
+                    data-category="arenas"
+                    data-name="arena roja volcanica"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./ArenaR.jpeg"
+                            alt="Arena Roja Volcánica"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Arenas
+                        </span>
+
+                        <h3>
+                            Arena Roja Volcánica
+                        </h3>
+
+                        <p>
+                            Arena Volcanica roja para relleno o decoracion.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ARENA DE RÍO -->
+
+                <article
+                    class="product-card"
+                    data-category="arenas"
+                    data-name="arena de rio"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./ArenR.jpg"
+                            alt="Arena de Río"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Arenas
+                        </span>
+
+                        <h3>
+                            Arena de Río
+                        </h3>
+
+                        <p>
+                            Arena de río ideal para mezclas de concreto, repello y trabajos de construcción.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PIEDRÍN -->
+
+                <article
+                    class="product-card"
+                    data-category="arenas"
+                    data-name="piedrin"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./Piedrin.jpg"
+                            alt="Piedrín"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Materiales
+                        </span>
+
+                        <h3>
+                            Piedrín
+                        </h3>
+
+                        <p>
+                           Piedrín ideal para concreto, fundiciones y trabajos de construcción.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SELECTO -->
+
+                <article
+                    class="product-card"
+                    data-category="arenas"
+                    data-name="selecto"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./Selecto.jpg"
+                            alt="Selecto"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Materiales
+                        </span>
+
+                        <h3>
+                            Selecto
+                        </h3>
+
+                        <p>
+                            Selecto ideal para rellenos, nivelación de terrenos y diferentes trabajos de construcción.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CEMENTO HOLCIM -->
+
+                <article
+                    class="product-card"
+                    data-category="cemento"
+                    data-name="cemento holcim"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./Holmic.jpeg"
+                            alt="Cemento Holcim"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Cemento
+                        </span>
+
+                        <h3>
+                            Cemento Holcim
+                        </h3>
+
+                        <p>
+                            Cemento Holcim mejorar la flexibilidad, y la retención de agua en morteros y revoques.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CEMENTO UNIBLOCK -->
+
+                <article
+                    class="product-card"
+                    data-category="cemento"
+                    data-name="cemento uniblock"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./Uniblock.jpeg"
+                            alt="Cemento Uniblock"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Cemento
+                        </span>
+
+                        <h3>
+                            Cemento Uniblock
+                        </h3>
+
+                        <p>
+                            Altamente eficiente y de muy buena calidad para repellar, sellar muros en un solo paso..
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CEMENTO STARK -->
+
+                <article
+                    class="product-card"
+                    data-category="cemento"
+                    data-name="cemento stark"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./Stark.jpeg"
+                            alt="Cemento Stark"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Cemento
+                        </span>
+
+                        <h3>
+                            Cemento Stark
+                        </h3>
+
+                        <p>
+                            Es ampliamente considerado por albañiles y constructores como la marca líder.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CEMENTO PROGRESO -->
+
+                <article
+                    class="product-card"
+                    data-category="cemento"
+                    data-name="cemento progreso"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./Progreso.jpeg"
+                            alt="Cemento Progreso"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Cemento
+                        </span>
+
+                        <h3>
+                            Cemento Progreso
+                        </h3>
+
+                        <p>
+                            Cemento gris con una resistencia de 4060 PSI en presentación de 42.5 kg.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOCK -->
+
+                <article
+                    class="product-card"
+                    data-category="block"
+                    data-name="block"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./block.jpeg"
+                            alt="Block"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Block
+                        </span>
+
+                        <h3>
+                            Block
+                        </h3>
+
+                        <p>
+                            Block de alta calidad 15x20x40 ideal para todo tipo de coustruccion.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- BLOCK SOLERAS -->
+
+                <article
+                    class="product-card"
+                    data-category="block"
+                    data-name="block soleras"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./soleras.jpeg"
+                            alt="Block Soleras"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Block
+                        </span>
+
+                        <h3>
+                            Block Soleras
+                        </h3>
+
+                        <p>
+                            Block tipo solera 15x20x40 ideal para refuerzos de concreto en paredes.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HIERRO -->
+
+                <article
+                    class="product-card"
+                    data-category="hierro"
+                    data-name="hierro"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./Hierro.jpg"
+                            alt="Hierro"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Hierro
+                        </span>
+
+                        <h3>
+                            Hierro
+                        </h3>
+
+                        <p>
+                            Barras de acero usadas para dar fuerza y soporte al concreto en las construcciones.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- LÁMINA -->
+
+                <article
+                    class="product-card"
+                    data-category="lamina"
+                    data-name="lamina"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./Lamina.jpg"
+                            alt="Lámina"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            Lámina
+                        </span>
+
+                        <h3>
+                            Lámina
+                        </h3>
+
+                        <p>
+                            Material Para techos y todo tipo de coustruccion.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PVC -->
+
+                <article
+                    class="product-card"
+                    data-category="pvc"
+                    data-name="tubos pvc"
+                >
+
+                    <div class="product-image">
+
+                        <img
+                            src="./PVC.jpeg"
+                            alt="Tubos PVC"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <span class="product-category">
+                            PVC
+                        </span>
+
+                        <h3>
+                            Tubos PVC
+                        </h3>
+
+                        <p>
+                            Tubos PVC para instalaciones y
+                            proyectos de construcción.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SIN RESULTADOS -->
+
+                <div
+                    class="no-results"
+                    id="noResults"
+                >
+
+                    <h3>
+                        No encontramos ese producto
+                    </h3>
+
+                    <p>
+                        Intenta buscar con otro nombre.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CARACTERÍSTICAS
+    ===================================================== -->
+
+    <section class="features">
+
+        <div class="container">
+
+
+            <div class="section-title">
+
+                <small>
+                    Bloquera El Éxito
+                </small>
+
+                <h2>
+                    Todo para tu construcción
+                </h2>
+
+                <p>
+                    Encuentra diferentes materiales para tus
+                    proyectos en un solo lugar.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+
+                <div class="feature">
+
+                    <h3>
+                        Variedad de materiales
+                    </h3>
+
+                    <p>
+                        Arena, cemento, block, hierro, lámina,
+                        PVC y diferentes materiales.
+                    </p>
+
+                </div>
+
+
+                <div class="feature">
+
+                    <h3>
+                        Para diferentes proyectos
+                    </h3>
+
+                    <p>
+                        Materiales para trabajos de construcción,
+                        remodelación y mantenimiento.
+                    </p>
+
+                </div>
+
+
+                <div class="feature">
+
+                    <h3>
+                        Estamos cerca de ti
+                    </h3>
+
+                    <p>
+                        Visítanos en nuestra ubicación en
+                        Guazacapán, Santa Rosa.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         UBICACIÓN
+    ===================================================== -->
+
+    <section
+        class="location"
+        id="ubicacion"
+    >
+
+        <div class="container">
+
+
+            <div class="location-grid">
+
+
+                <div>
+
+                    <h2>
+                        Nuestra ubicación
+                    </h2>
+
+                    <p>
+                        Encuéntranos fácilmente en Guazacapán,
+                        Santa Rosa.
+                    </p>
+
+
+                    <div class="address">
+
+                        <strong>
+                            Bloquera El Éxito
+                        </strong>
+
+                        <p>
+                            CA02, Aldea Poza de Agua,
+                            Guazacapán, Santa Rosa.
+                        </p>
+
+                        <p>
+                            Frente a Hotel Costa Linda.
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Hotel+Costa+Linda+Guazacapan+Santa+Rosa+Guatemala"
+                        target="_blank"
+                        class="btn btn-primary"
+                    >
+
+                        Abrir Google Maps
+
+                    </a>
+
+
+                </div>
+
+
+                <div>
+
+                    <iframe
+                        class="map"
+                        loading="lazy"
+                        src="https://www.google.com/maps?q=Hotel+Costa+Linda+Guazacapan+Santa+Rosa+Guatemala&output=embed">
+                    </iframe>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CONTACTO
+    ===================================================== -->
+
+    <section
+        class="contact"
+        id="contacto"
+    >
+
+        <div class="container">
+
+
+            <div class="section-title">
+
+                <small>
+                    Contáctanos
+                </small>
+
+                <h2>
+                    Estamos para ayudarte
+                </h2>
+
+                <p>
+                    Comunícate con nosotros para obtener
+                    información sobre nuestros productos.
+                </p>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- TELÉFONOS -->
+                <div class="contact-card">
+                    <div class="contact-icon" aria-hidden="true">☎</div>
+
+                    <h3>Comunícate con nosotros</h3>
+
+                    <p>
+                        Llámanos directamente para consultar
+                        precios, disponibilidad y productos.
+                    </p>
+
+                    <div class="phone-list">
+
+                        <div class="phone-item">
+                            <span class="phone-label">Tigo</span>
+                            <a href="tel:+50249666412" class="phone-number">
+                                4966 6412
+                            </a>
+                        </div>
+
+                        <div class="phone-item">
+                            <span class="phone-label">Claro</span>
+                            <a href="tel:+50247250498" class="phone-number">
+                                4725 0498
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- PRODUCTOS -->
+                <div class="contact-card products-card">
+                    <div class="contact-icon" aria-hidden="true">✓</div>
+
+                    <h3>Productos</h3>
+
+                    <p>
+                        Encuentra materiales para diferentes
+                        trabajos de construcción.
+                    </p>
+
+                    <p class="contact-products-text">
+                        Arena · Cemento · Block · Hierro
+                        <br>
+                        Lámina · PVC y más
+                    </p>
+
+                    <a href="#productos" class="call-button">
+                        Ver productos
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         FOOTER
+         LIMPIO
+    ===================================================== -->
+
+    <footer>
+
+        <div class="copyright">
+
+            © <span id="year"></span>
+
+            Todos los derechos reservados.
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ===================================================== -->
+
+    <script>
+
+
+        /* =====================================================
+           MENÚ PARA TELÉFONO
+        ===================================================== */
+
+        const menuBtn =
+            document.getElementById("menuBtn");
+
+
+        const navLinks =
+            document.getElementById("navLinks");
+
+
+        menuBtn.addEventListener(
+            "click",
+            function () {
+
+                navLinks.classList.toggle("active");
+
+            }
+        );
+
+
+        /* =====================================================
+           CERRAR MENÚ AL SELECCIONAR
+        ===================================================== */
+
+        document
+            .querySelectorAll(".nav-links a")
+            .forEach(function(link) {
+
+                link.addEventListener(
+                    "click",
+                    function() {
+
+                        navLinks.classList.remove("active");
+
+                    }
+                );
+
+            });
+
+
+        /* =====================================================
+           FILTROS
+        ===================================================== */
+
+        const filterButtons =
+            document.querySelectorAll(".filter-btn");
+
+
+        const products =
+            document.querySelectorAll(".product-card");
+
+
+        const noResults =
+            document.getElementById("noResults");
+
+
+        function filterProducts(category) {
+
+            let visible = 0;
+
+
+            products.forEach(function(product) {
+
+                const productCategory =
+                    product.getAttribute("data-category");
+
+
+                if (
+                    category === "todos" ||
+                    productCategory === category
+                ) {
+
+                    product.style.display = "block";
+
+                    visible++;
+
+                }
+
+                else {
+
+                    product.style.display = "none";
+
+                }
+
+            });
+
+
+            noResults.style.display =
+                visible === 0
+                    ? "block"
+                    : "none";
+
+        }
+
+
+        filterButtons.forEach(function(button) {
+
+            button.addEventListener(
+                "click",
+                function() {
+
+
+                    filterButtons.forEach(
+                        function(btn) {
+
+                            btn.classList.remove("active");
+
+                        }
+                    );
+
+
+                    button.classList.add("active");
+
+
+                    const category =
+                        button.getAttribute("data-filter");
+
+
+                    document.getElementById(
+                        "searchInput"
+                    ).value = "";
+
+
+                    filterProducts(category);
+
+                }
+            );
+
+        });
+
+
+        /* =====================================================
+           BUSCADOR
+        ===================================================== */
+
+        const searchInput =
+            document.getElementById("searchInput");
+
+
+        searchInput.addEventListener(
+            "input",
+            function() {
+
+
+                const search =
+                    searchInput.value
+                        .toLowerCase()
+                        .trim();
+
+
+                let visible = 0;
+
+
+                products.forEach(function(product) {
+
+
+                    const name =
+                        product
+                            .getAttribute("data-name")
+                            .toLowerCase();
+
+
+                    const text =
+                        product.innerText.toLowerCase();
+
+
+                    if (
+                        name.includes(search) ||
+                        text.includes(search)
+                    ) {
+
+                        product.style.display = "block";
+
+                        visible++;
+
+                    }
+
+                    else {
+
+                        product.style.display = "none";
+
+                    }
+
+                });
+
+
+                noResults.style.display =
+                    visible === 0
+                        ? "block"
+                        : "none";
+
+
+                if (search !== "") {
+
+
+                    filterButtons.forEach(
+                        function(btn) {
+
+                            btn.classList.remove("active");
+
+                        }
+                    );
+
+                }
+
+                else {
+
+
+                    filterButtons.forEach(
+                        function(btn) {
+
+                            btn.classList.remove("active");
+
+                        }
+                    );
+
+
+                    document
+                        .querySelector(
+                            '[data-filter="todos"]'
+                        )
+                        .classList.add("active");
+
+                }
+
+            }
+        );
+
+
+        /* =====================================================
+           AÑO AUTOMÁTICO
+        ===================================================== */
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+    </script>
+
+
+</body>
+
+</html>
